@@ -6,6 +6,6 @@
 
 Entry for [Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e) on make.fun.
 
- writes a tight Bitcoin outlook (where BTC stands now, the drivers that matter into end of 2026, and one Christmas Day price call with range and stated confidence) to .
+`main.py` writes a tight Bitcoin outlook (where BTC stands now, the drivers that matter into end of 2026, and one Christmas Day price call with range and stated confidence) to `/output/entry.txt`.
 
-Run: 
+Run: `python3 main.py`
